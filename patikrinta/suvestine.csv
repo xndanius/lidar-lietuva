@@ -1,5 +1,5 @@
-tipas,patikrinta_vietu,daugiau_5_proc,ties_5_proc_bus_perziureta,nuo_2_iki_5_proc,maziau_2_proc
-piliakalnis,226,0,0,2,224
-pilkapis,177,3,5,25,144
-meteorito krateris,11,0,0,0,11
-vietovardis,3,0,0,0,3
+tipas,patikrinta_vietu,nuo_5_proc,nuo_2_iki_5_proc,maziau_2_proc
+piliakalnis,226,0,2,224
+pilkapis,177,3,29,145
+meteorito krateris,11,0,0,11
+vietovardis,3,0,0,3

@@ -26,13 +26,15 @@ Stulpeliai: `id`, `lat`, `lon` (WGS84), `x_lks94`, `y_lks94` (LKS94, EPSG:3346),
 
 ## 2. Galimi pilkapiai
 
-| Nr. | Vieta | Koordinatės (WGS84) | Kauburių | Ar tikri pilkapiai? | Ar dar niekam nežinomi? | Ištrauka |
-|---|---|---|---|---|---|---|
-| 1 | Šalčininkų r., Pukštos miškas prie Sližiūnų | 54.44055, 25.28356 | 16 | ~40 % | ~10 % | [vaizdas](pilkapiai/1_sliziunai.jpg) |
-| 2 | Šalčininkų r., Barovkos miškas prie Reistinių | 54.25543, 25.67687 | 5-6 | ~55 % | ~8 % | [vaizdas](pilkapiai/2_reistiniai.jpg) |
-| 3 | Molėtų r., Motiejūnų šilelis | 55.38388, 25.36002 | 2 | ~15 % | ~6 % | [vaizdas](pilkapiai/3_motiejunai.jpg) |
+| Nr. | Vieta | Koordinatės (WGS84) | Kauburių | Ar tikri pilkapiai? | Jei tikri, ar niekam nežinomi? | Naujas radinys | Ištrauka |
+|---|---|---|---|---|---|---|---|
+| 1 | Šalčininkų r., Pukštos miškas prie Sližiūnų | 54.44055, 25.28356 | 16 | ~45 % | ~33 % | ~15 % | [vaizdas](pilkapiai/1_sliziunai.jpg) |
+| 2 | Šalčininkų r., Barovkos miškas prie Reistinių | 54.25543, 25.67687 | 5-6 | ~35 % | ~35 % | ~12 % | [vaizdas](pilkapiai/2_reistiniai.jpg) |
+| 3 | Molėtų r., Motiejūnų šilelis | 55.38388, 25.36002 | 2 | ~15 % | ~45 % | ~7 % | [vaizdas](pilkapiai/3_motiejunai.jpg) |
 
-Procentai yra mūsų įvertinimas, ne matavimas. Vietoje dar niekas netikrino. Visi duomenys: [`pilkapiai/kandidatai.csv`](pilkapiai/kandidatai.csv).
+Procentai yra mūsų įvertinimas, ne matavimas. „Naujas radinys“ = „Ar tikri pilkapiai?“ × „Jei tikri, ar niekam nežinomi?“. Vietoje dar niekas netikrino. Visi duomenys: [`pilkapiai/kandidatai.csv`](pilkapiai/kandidatai.csv).
+
+Patikrinta 2026-12-15, niekur šių vietų nerasta: Kultūros vertybių registras; naujų pilkapynų sąrašai (E. Šatavičius, ATL 2017, 2018 ir 2022; G. Piličiauskas, ATL 2024); „Archeologinių tyrinėjimų Lietuvoje“ tomai 1947-2024 pagal vietovardžius; VLE; seni 1860-1940 m. žemėlapiai; vietovardžiai aplink. Nr. 2 yra tame pačiame miške kaip E. Šatavičiaus 2018 m. rasti Gurelių I ir Urelių I pilkapynai (0,8 ir 1,5 km), bet atskirai nuo jų.
 
 Prašome nekasinėti ir neieškoti metalo detektoriais: archeologinius tyrimus gali atlikti tik archeologai su leidimu. Prieš eidami į mišką pasiteiraukite žemės savininko.
 
@@ -74,5 +76,5 @@ Klausimai ir pastebėjimai: X [@xndanius](https://x.com/xndanius) arba GitHub Is
 An AI is going through Lithuania's airborne LiDAR (2019-2022) to find what the eye cannot see under the forest. As of 15 December 2026 it has covered about 18 % of the country (496 of 2 741 squares of 5 × 5 km).
 
 - **Sinkholes:** 15 273 possible sinkholes in the Biržai-Pasvalys karst, with coordinates, width and depth (`smegduobes/`). Roughly half should be real sinkholes. None has been checked on the ground.
-- **Possible barrows:** 3 candidate groups with coordinates and LiDAR excerpts (`pilkapiai/`). The odds are our estimates and nothing has been checked on the ground. Please do not dig or use metal detectors: excavation needs a licensed archaeologist and a permit.
+- **Possible barrows:** 3 candidate groups with coordinates and LiDAR excerpts (`pilkapiai/`). Odds of a new find: about 15 %, 12 % and 7 % (real barrows × not yet known to anyone). They are our estimates and nothing has been checked on the ground. Please do not dig or use metal detectors: excavation needs a licensed archaeologist and a permit.
 - Data and images: CC BY 4.0. Contact: [@xndanius](https://x.com/xndanius).

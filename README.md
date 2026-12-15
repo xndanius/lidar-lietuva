@@ -4,7 +4,7 @@ Lėktuvo lazeris (LiDAR) mato žemės paviršių po mišku. Šiame projekte dirb
 
 Būsena 2026-12-15: peržiūrėta 496 iš 2 741 kvadratų (5 × 5 km), apie 18 % Lietuvos. Paieška tęsiasi, kasdien apie 100 kvadratų.
 
-![Lazeris mato po mišku](paveikslai/1_pilkapiai_po_misku.jpg)
+![Pukštos miškas prie Sližiūnų: aerofoto ir lazerio vaizdas](paveikslai/radinys_1_sliziunai.jpg)
 
 ## 1. Smegduobės Biržų-Pasvalio karste
 
@@ -22,7 +22,7 @@ Kiek galima tikėti:
 
 Stulpeliai: `id`, `lat`, `lon` (WGS84), `x_lks94`, `y_lks94` (LKS94, EPSG:3346), `plotis_m`, `gylis_m`, `turis_m3`, `kvadratas`.
 
-![Smegduobės](paveikslai/2_smegduobes.jpg)
+![Kirkilų apylinkės: aerofoto ir lazerio vaizdas](paveikslai/radinys_2_kirkilai.jpg)
 
 ## 2. Galimi pilkapiai
 
@@ -37,6 +37,8 @@ Procentai yra mūsų įvertinimas, ne matavimas. Vietoje dar niekas netikrino. V
 Prašome nekasinėti ir neieškoti metalo detektoriais: archeologinius tyrimus gali atlikti tik archeologai su leidimu. Prieš eidami į mišką pasiteiraukite žemės savininko.
 
 ![Nr. 1: Pukštos miškas prie Sližiūnų](pilkapiai/1_sliziunai.jpg)
+
+Aerofoto ir lazerio vaizdai: [Nr. 1](paveikslai/radinys_1_sliziunai.jpg), [Nr. 2](paveikslai/radinys_3_reistiniai.jpg), [Nr. 3](paveikslai/radinys_4_motiejunai.jpg).
 
 ## 3. Ką patikrinome ir atmetėme
 

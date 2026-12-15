@@ -40,7 +40,7 @@ Prašome nekasinėti ir neieškoti metalo detektoriais: archeologinius tyrimus g
 
 ## 3. Ką patikrinome ir atmetėme
 
-Prie stalo patikrinta 417 vietų: reljefas, ortofoto, senieji žemėlapiai, paveldo registras. Liko 3 kandidatai. Dar 5 vietos yra ties 5 % riba, jas peržiūrėsime iš naujo. Kitos atmestos: jau žinomi paveldo objektai, natūralios kalvos, karo laikų duobės ir įtvirtinimai, karjerai, kelių ir geležinkelio iškasos, kūdros, duomenų triukšmas. Suvestinė: [`patikrinta/suvestine.csv`](patikrinta/suvestine.csv).
+Prie stalo patikrinta 417 vietų: reljefas, ortofoto, senieji žemėlapiai, paveldo registras. Liko 3 kandidatai. Kitos atmestos: jau žinomi paveldo objektai, natūralios kalvos, karo laikų duobės ir įtvirtinimai, karjerai, kelių ir geležinkelio iškasos, kūdros, duomenų triukšmas. Suvestinė: [`patikrinta/suvestine.csv`](patikrinta/suvestine.csv).
 
 Meteoritų kraterių kol kas nerasta: visi kandidatai pasirodė esą kūdros ar duobės.
 
